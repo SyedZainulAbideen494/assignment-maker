@@ -1,0 +1,206 @@
+:root {
+  --border: #dbdbdb;
+  --accent: #0095f6;
+  --muted: #737373;
+  --bg: #fafafa;
+  --white: #fff;
+}
+
+body {
+  background: var(--bg);
+  font-family: "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+/* Wrapper */
+.login-page {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 32px;
+  padding: 20px;
+}
+
+/* Left phone mock (hidden on mobile) */
+.phone-side {
+  display: none;
+}
+@media (min-width: 880px) {
+  .phone-side {
+    display: block;
+  }
+  .phone-image {
+    width: 380px;
+    height: auto;
+  }
+}
+
+/* Right form area */
+.form-side {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+}
+
+/* Login box */
+.login-box {
+  background: var(--white);
+  border: 1px solid var(--border);
+  width: 350px;
+  padding: 40px 40px 24px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.insta-logo {
+  width: 175px;
+  margin-bottom: 36px;
+}
+
+.login-form {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.input {
+  width: 100%;
+  padding: 10px 8px;
+  border: 1px solid var(--border);
+  border-radius: 3px;
+  background: #fafafa;
+  font-size: 12px;
+  outline: none;
+}
+.input:focus {
+  border-color: #a8a8a8;
+}
+
+.pwd-wrap {
+  position: relative;
+}
+.show-btn {
+  position: absolute;
+  right: 8px;
+  top: 6px;
+  border: none;
+  background: none;
+  color: var(--accent);
+  font-weight: 600;
+  font-size: 12px;
+  cursor: pointer;
+}
+
+.login-btn {
+  background: var(--accent);
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  padding: 8px 0;
+  margin-top: 10px;
+  font-weight: 600;
+  cursor: pointer;
+}
+.login-btn:disabled {
+  opacity: 0.4;
+}
+
+/* Divider */
+.divider {
+  display: flex;
+  align-items: center;
+  margin: 12px 0;
+  color: var(--muted);
+  font-size: 13px;
+  font-weight: 600;
+}
+.divider .line {
+  flex: 1;
+  height: 1px;
+  background: var(--border);
+}
+.divider .or {
+  margin: 0 18px;
+}
+
+/* Facebook login */
+.fb-btn {
+  background: none;
+  border: none;
+  color: #385185;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.forgot-link {
+  display: block;
+  text-align: center;
+  margin-top: 12px;
+  font-size: 12px;
+  color: #00376b;
+  text-decoration: none;
+}
+
+/* Signup box */
+.signup-box {
+  background: var(--white);
+  border: 1px solid var(--border);
+  width: 350px;
+  text-align: center;
+  padding: 20px;
+  font-size: 14px;
+}
+.signup-box a {
+  color: var(--accent);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+/* Get app section */
+.get-app {
+  text-align: center;
+  margin-top: 16px;
+  color: var(--muted);
+  font-size: 14px;
+}
+.store-btns {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  margin-top: 10px;
+}
+.store-btns img {
+  height: 40px;
+}
+
+/* Message */
+.msg {
+  text-align: center;
+  font-size: 13px;
+  color: var(--muted);
+  margin-top: 10px;
+}
+
+/* Mobile */
+@media (max-width: 400px) {
+  .login-box,
+  .signup-box {
+    border: none;
+    background: none;
+  }
+  .login-page {
+    gap: 0;
+    padding: 0;
+  }
+}
